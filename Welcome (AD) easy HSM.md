@@ -93,7 +93,8 @@ Smb shares to observe the access permission of my current credentials
 nxc smb WELCOME.local -u 'e.hills' -p 'Il0vemyj0b2025!' --shares 
 ```
 
-![[Pasted image 20261216160448.png]]
+<img width="1287" height="281" alt="image" src="https://github.com/user-attachments/assets/942b3d56-c701-4aa2-bc09-4193d757f717" />
+
 
 Checking the Users in the AD from the e.hills username 
 
