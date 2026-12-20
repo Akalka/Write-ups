@@ -49,19 +49,23 @@ Check privileges
 
 <img width="799" height="188" alt="image" src="https://github.com/user-attachments/assets/a3c36373-dc0c-4d45-a894-a13425e3a01f" />
 
+
 uploading the ligolo-ng agent to the target 
 
 <img width="1481" height="515" alt="image" src="https://github.com/user-attachments/assets/c96f08c6-b138-4544-9872-9ab44711fe51" />
 
+
 Extracting the zip file 
 
 <img width="837" height="515" alt="image" src="https://github.com/user-attachments/assets/ab632d06-6232-4afa-adda-33a9afb4ac76" />
+
 
 ## Use the Windows Server as a pivot point to access the web server.
 
 Setting-up ligolo proxy 
 
 <img width="1327" height="490" alt="image" src="https://github.com/user-attachments/assets/0b2f9e81-9465-4991-acb7-c308db4549cb" />
+
 
 connection established to ligolo
 
@@ -71,9 +75,11 @@ connection established to ligolo
 
 <img width="1479" height="498" alt="image" src="https://github.com/user-attachments/assets/9c036b79-6dfc-4619-8efd-d7607f2b0b74" />
 
+
 selecting the current session and observing the route-list 
 
 <img width="1017" height="489" alt="image" src="https://github.com/user-attachments/assets/62b0ba7c-a4c0-436f-b93c-ba04e71e6ec9" />
+
 
 Creating a interface called pivot 
 
@@ -87,10 +93,12 @@ route_add --name pivot --route 240.0.0.1/32
 ```
 
 
+
 ```bash
 [Agent : EC2AMAZ-IIE0STR\j.smith@EC2AMAZ-IIE0STR] » route_add --name pivot --route 240.0.0.1/32 
 INFO[1027] Route created. 
 ```
+
 
 Starting the tunnel using our created (pivot) interface 
 
@@ -103,6 +111,7 @@ tunnel_start --tun pivot
 [Agent : EC2AMAZ-IIE0STR\j.smith@EC2AMAZ-IIE0STR] » tunnel_start --tun pivot
 INFO[1093] Starting tunnel to EC2AMAZ-IIE0STR\j.smith@EC2AMAZ-IIE0STR (0effc9606665)
 ```
+
 
 now we are creating a route from our pivot tunnel to the target machine ( web server)
 
@@ -125,9 +134,11 @@ nmap -sC -A 10.1.94.227
 
 <img width="1062" height="549" alt="image" src="https://github.com/user-attachments/assets/f57c7a4d-d9c8-4aeb-a567-67021962f819" />
 
+
 web interface 
 
 <img width="1076" height="996" alt="image" src="https://github.com/user-attachments/assets/950e14fb-447a-4ce2-8610-87745484ab73" />
+
 
 using feroxbuster to find out all directories
 
