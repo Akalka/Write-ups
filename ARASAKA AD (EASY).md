@@ -142,7 +142,8 @@ bloodhound-python -d hacksmarter.local -u 'faraday' -p 'hacksmarter123' -ns 10.1
 nxc smb 10.10.10.10 -u 'faraday' -p 'hacksmarter' --kerberoasting output.txt
 ```
 
-<img width="1117" height="292" alt="image" src="https://github.com/user-attachments/assets/f098d0a8-a04e-42a2-94b3-036fb1771e68" />
+<img width="1897" height="385" alt="image" src="https://github.com/user-attachments/assets/e8c50d66-5446-4bc6-b19d-fbb45b57aa9f" />
+
 
 
 ## IF nxc doesn't work use impacket-GetusersSPNs  
