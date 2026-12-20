@@ -111,7 +111,7 @@ nxc smb 10.10.10.10 -u 'faraday' -p 'hacksmarter123' --generate-hosts-file host.
 nxc ldap 10.10.10.10 -u 'faraday' -p 'hacksmarter' --bloodhound --collection All --dns-server 10.10.10.10 
 ```
 
-give the blood hound data querying the AD ( nxc doesn't works so i switched to bloodhound-python)
+nxc doesn't works so i switched to bloodhound-python you can use other tools like rust-hound.
 
 ```bash
 bloodhound-python -d hacksmarter.local -u 'faraday' -p 'hacksmarter123' -ns 10.1.248.7 -c All --zip
