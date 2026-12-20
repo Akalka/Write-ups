@@ -1,6 +1,7 @@
 Two labs often a group lab 
 
-![](../../Pasted%20image%2020261217211638.png)
+<img width="384" height="286" alt="image" src="https://github.com/user-attachments/assets/7b683605-04a3-488c-9966-9a3c363bdb8b" />
+
 
 ## Objective
 
@@ -31,31 +32,33 @@ HackSmarter123321123
 
 Tried multiple times with xfreerdp but failed so switched to Evil-winrm
 
-![](../../Pasted%20image%2020261217213849.png)
+<img width="1477" height="570" alt="image" src="https://github.com/user-attachments/assets/334237b0-5ba8-4098-aae4-d85fbbdd4b8f" />
+
 
 ```bash 
 evil-winrm evil-winrm -u 'j.smith' -p 'HackSmarter123' -i 10.1.28.177 
 ```
 
-![](../../Pasted%20image%2020261217213940.png)
+<img width="1158" height="390" alt="image" src="https://github.com/user-attachments/assets/78fb078a-bb08-4b85-8ca1-cac8f4334be6" />
+
 
 Check privileges 
 
-![](../../Pasted%20image%2020261217220928.png)
+<img width="799" height="188" alt="image" src="https://github.com/user-attachments/assets/a3c36373-dc0c-4d45-a894-a13425e3a01f" />
 
 uploading the ligolo-ng agent to the target 
 
-![](../../Pasted%20image%2020261217231200.png)
+<img width="1481" height="515" alt="image" src="https://github.com/user-attachments/assets/c96f08c6-b138-4544-9872-9ab44711fe51" />
 
 Extracting the zip file 
 
-![](../../Pasted%20image%2020261217231250.png)
+<img width="837" height="515" alt="image" src="https://github.com/user-attachments/assets/ab632d06-6232-4afa-adda-33a9afb4ac76" />
 
 ## Use the Windows Server as a pivot point to access the web server.
 
 Setting-up ligolo proxy 
 
-![](../../Pasted%20image%2020261217231837.png)
+<img width="1327" height="490" alt="image" src="https://github.com/user-attachments/assets/0b2f9e81-9465-4991-acb7-c308db4549cb" />
 
 connection established to ligolo
 
@@ -63,15 +66,15 @@ connection established to ligolo
 .\agent.exe -connect 10.200.145.12:11601 -ignore-cert
 ```
 
-![](../../Pasted%20image%2020261217233448.png)
+<img width="1479" height="498" alt="image" src="https://github.com/user-attachments/assets/9c036b79-6dfc-4619-8efd-d7607f2b0b74" />
 
 selecting the current session and observing the route-list 
 
-![](../../Pasted%20image%2020261217233601.png)
+<img width="1017" height="489" alt="image" src="https://github.com/user-attachments/assets/62b0ba7c-a4c0-436f-b93c-ba04e71e6ec9" />
 
 Creating a interface called pivot 
 
-![](../../Pasted%20image%2020261217233720.png)
+<img width="1087" height="834" alt="image" src="https://github.com/user-attachments/assets/a322d546-77ab-42ec-a496-393634c809ee" />
 
 
 Adding the route name 
@@ -117,11 +120,11 @@ Using nmap to check the ports of the target web
 nmap -sC -A 10.1.94.227 
 ```
 
-![](../../Pasted%20image%2020261217235551.png)
+<img width="1062" height="549" alt="image" src="https://github.com/user-attachments/assets/f57c7a4d-d9c8-4aeb-a567-67021962f819" />
 
 web interface 
 
-![](../../Pasted%20image%2020261218001049.png)
+<img width="1076" height="996" alt="image" src="https://github.com/user-attachments/assets/950e14fb-447a-4ce2-8610-87745484ab73" />
 
 using feroxbuster to find out all directories
 
@@ -129,7 +132,8 @@ using feroxbuster to find out all directories
 feroxbuster -w /usr/share/wordlists/dirbuster/directory-list-2.3-medium.txt -u "http://10.1.94.227/" -x html
 ```
 
-![](../../Pasted%20image%2020261218000935.png)
+<img width="1371" height="646" alt="image" src="https://github.com/user-attachments/assets/10ff345c-d0df-4172-9d08-07712226531a" />
+
 
 Accessing the login page from the credentials 
 
@@ -139,12 +143,14 @@ t.ramsbey
 HackSmarter123321123
 ```
 
-![](../../Pasted%20image%2020261218001131.png)
+<img width="752" height="361" alt="image" src="https://github.com/user-attachments/assets/3a96a985-936b-4f74-a10c-667cee71315e" />
+
 
 ## Log in to demonstrate impact (and retrieve the flag).
 
  The flag 
 
-![](../../Pasted%20image%2020261218001212.png)
+<img width="921" height="272" alt="image" src="https://github.com/user-attachments/assets/3ff08648-5aaf-4b73-b309-b883d89c29ef" />
+
 
 DONE 
