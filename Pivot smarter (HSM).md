@@ -1,3 +1,6 @@
+# Pivot smarter (HSM)
+
+
 Two labs often a group lab 
 
 <img width="384" height="286" alt="image" src="https://github.com/user-attachments/assets/7b683605-04a3-488c-9966-9a3c363bdb8b" />
